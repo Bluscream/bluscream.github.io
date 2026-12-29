@@ -1,0 +1,16 @@
+{
+  "name": "bios-guide",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Click-through guides for BIOS settings",
+  "type": "module",
+  "scripts": {
+    "check": "tsc -p jsconfig.json",
+    "test": "node --test \"test/**/*.test.js\"",
+    "verify": "npm run check && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.5",
+    "typescript": "^7.0.0"
+  }
+}
